@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact – Hiroto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<Style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  color: #222;
+}
+
+/* MAP */
+.map-wrap iframe {
+    margin: 80px auto;
+  width: 100%;
+  height: 55vw;
+  border: none;
+}
+
+/* CONTACT SECTION */
+.contact {
+  max-width: 1200px;
+  margin: 100px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+}
+
+/* LEFT */
+.contact-info h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.contact-info p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.hours {
+  display: flex;
+  gap: 40px;
+}
+
+/* RIGHT */
+.contact-form h3 {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  border: none;
+  border-bottom: 1px solid #ddd;
+  padding: 12px 0;
+  font-size: 14px;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.contact-form button {
+  width: fit-content;
+  margin-top: 10px;
+  background: none;
+  border: none;
+  color: #f1b21c;
+  font-weight: 600;
+  cursor: pointer;
+  border-bottom: 2px solid #f1b21c;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .contact {
+    grid-template-columns: 1fr;
+  }
+  .hours {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .map-wrap iframe {
+    height: 300px;
+  }
+}
+
+</Style>
+</head>
+<body>
+   <header>
+        <div class="nav">
+            <div class="logo">
+                <img src="asset/images/logo.png" alt="">
+            </div>
+            <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Rooms.html">Rooms</a></li>
+            <li><a href="About.html">About Us</a></li>
+            <li><a href="#">Pages</a></li>
+            <li><a href="News.html">News</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            </ul>
+            <a href="#" class="book-btn">Book Now →</a>
+        </div>
+    </header>
+<!-- ===== MAP ===== -->
+<section class="map-wrap">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.841353815564!2d-74.00594168459398!3d40.71277597933195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a3169b9d5ef%3A0x8e9f5c8c1b6e1f9c!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1704200000000"
+    allowfullscreen=""
+    loading="lazy">
+  </iframe>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact">
+  <div class="contact-info">
+    <h4>Contact Us</h4>
+    <p>(123) 456-789-910</p>
+    <p>info.colorlib@gmail.com</p>
+
+    <h4>Address</h4>
+    <p>96 Ernser Vista Suite 437, NY<br>United States</p>
+
+    <h4>Opening Time</h4>
+    <div class="hours">
+      <p><strong>Monday - Friday</strong><br>8 am - 9 pm</p>
+      <p><strong>Saturday - Sunday</strong><br>8 am - 9 pm</p>
+    </div>
+  </div>
+
+  <div class="contact-form">
+    <h3>Your question?</h3>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Email" required />
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+   <!-- ==== Footer Content -->
+    <footer>
+        <div class="footer-container">
+            <!-- Partner Logos -->
+            <div class="partner-logos">
+                <div class="partner-logo">
+                    <img src="asset/images/logo-1.png" alt="Stackture">
+                </div>
+                <div class="partner-logo">
+                    <img src="asset/images/logo-2.png" alt="CRAFTGENIC">
+                </div>
+                <div class="partner-logo">
+                    <img src="asset/images/logo-3.png" alt="Partner 3">
+                </div>
+                <div class="partner-logo">
+                    <img src="asset/images/logo-4.png" alt="Partner 4">
+                </div>
+                <div class="partner-logo">
+                    <img src="asset/images/logo-5.png" alt="Partner 5">
+                </div>
+            </div>
+
+
+
+            <!-- Footer Content -->
+            <div class="footer-content">
+                <!-- Left Section -->
+                <div class="footer-section">
+                    <h3>Hiroto</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> (123)456 - 78 - 91096</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Ernser Vista Suite 437, NY</p>
+                        <p><i class="fas fa-envelope"></i> Info.colorlib@gmail.com</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Middle Section -->
+                <div class="footer-section">
+                    <h3>Quick Link</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Booking</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Booking</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                    
+                </div>
+
+                <!-- Right Section -->
+                <div class="footer-section">
+                    <h3>Subscribe</h3>
+                    <div class="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your email address">
+                            <button class="btn-subscribe">Subscribe</button>
+                        </div>
+                    </div>
+                    <div class="find-us">
+                        <h4>Find Us:</h4>
+                        <div class="find-us-links">
+                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="copyright">
+                    Copyright ©2023 All rights reserved | This template is made with <i class="fas fa-heart"></i> by Colorlib
+                </div>
+                <div class="footer-bottom-links">
+                    <a href="#">Terms Of Use</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
